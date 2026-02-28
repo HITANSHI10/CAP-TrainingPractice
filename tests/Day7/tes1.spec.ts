@@ -1,13 +1,13 @@
 import {test} from "@playwright/test"
 
-// test("title",()=>{
-//     console.log("hii");
-// })
+test("title",()=>{
+    console.log("hii");
+})
 
 
-// test("title 2",()=>{
-//     console.log("hii");
-// })
+test("title 2",()=>{
+    console.log("hii");
+})
 
 
 // test("title 3",()=>{
